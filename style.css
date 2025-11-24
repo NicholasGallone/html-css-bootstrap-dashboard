@@ -1,0 +1,25 @@
+.nav-bg{
+    background-color: #212529;
+}
+
+.avlb{
+    background-color: green;
+    border: solid 5px green;
+    border-radius: 10px;
+    color: white;
+}
+.n-avlb{
+    background-color: red;
+    border: solid 5px red;
+    border-radius: 10px;
+    color: white;   
+}
+.lent{
+    background-color: goldenrod;
+    border: solid 5px goldenrod;
+    border-radius: 10px;
+    color: white; 
+}
+.title-font{
+    font-size: 35px;
+}
